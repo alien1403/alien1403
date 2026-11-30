@@ -11,9 +11,6 @@ Hey! I'm a Software Engineer at Google and a contributor to [Kueue](https://gith
 ---
 
 ### 📈 Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=alien1403&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Wave" />
-
 <br/><br/>
 
 <p align="center">
