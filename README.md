@@ -1,9 +1,4 @@
-# Răzvan-Mihai Hanghicel
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/razvanmihaihanghicel)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:hanghicelrazvanmihai@gmail.com)
-
-## About Me
 
 <table>
   <tbody>
@@ -13,6 +8,9 @@
     <tr><th scope="row">Interests</th><td>Machine Learning, Deep Learning, Reinforcement Learning</td></tr>
   </tbody>
 </table>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/razvanmihaihanghicel)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:hanghicelrazvanmihai@gmail.com)
 
 ## Activity & Stats
 
