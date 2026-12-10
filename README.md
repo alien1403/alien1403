@@ -17,8 +17,12 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alien1403&theme=github_dark" alt="Profile Details" />
 </p>
-
-
 <p align="center">
   <img width="390px" src="https://github-readme-streak-stats.herokuapp.com/?user=alien1403&hide_border=true&theme=dark" alt="alien1403" />
 </p>
+
+<picture>
+  <img src="https://raw.githubusercontent.com/alien1403/alien1403/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" style="display: block; margin: 0 auto;">
+</picture>
+
+
