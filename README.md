@@ -18,12 +18,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alien1403&theme=github_dark" alt="Profile Details" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alien1403&theme=github_dark" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=alien1403&theme=github_dark" alt="Top Languages" />
-</p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=alien1403&theme=github_dark" alt="Productive Time" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=alien1403&theme=github-dark&hide_border=true" alt="Streak Stats" />
 </p>
