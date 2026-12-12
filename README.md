@@ -14,9 +14,9 @@
 
 ## Activity & Stats
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alien1403&theme=github_dark" alt="Profile Details" />
-</p>
+</p> -->
 <p align="center">
   <img width="390px" src="https://github-readme-streak-stats.herokuapp.com/?user=alien1403&hide_border=true&theme=dark" alt="alien1403" />
 </p>
